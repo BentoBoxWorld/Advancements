@@ -1,11 +1,11 @@
 ---
 advancements:
-  completed: '&a [name] complété !'
-  size-changed: '&a Zone protégée de l''île augmentée de [number] !'
-  size-decreased: '&c Zone protégée de l''île diminuée de [number] !'
-  user-completed: '&a [name] a complété [description] !'
-  adv-disallowed: '&c Tu ne peux compléter des avancées que sur ta propre île. Révocation de [description].'
-  # Optional friendly names for advancements. If not listed, the advancement key is prettified.
-  # Example:
+  completed: '&a Progrès accompli : [name] !'
+  size-changed: '&a Zone protégée de l''île agrandie de [number] !'
+  size-decreased: '&c Zone protégée de l''île réduite de [number] !'
+  user-completed: '&a [name] a accompli le progrès [description] !'
+  adv-disallowed: '&c Tu ne peux accomplir des progrès que sur ta propre île. Progrès retiré : [description].'
+  # Noms lisibles facultatifs pour les progrès. Sinon, la clé du progrès est mise en forme automatiquement.
+  # Exemple :
   # names:
-  #   'minecraft:end/kill_dragon': 'Free the End'
+  #   'minecraft:end/kill_dragon': 'Libérer l''End'
